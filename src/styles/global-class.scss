@@ -1,0 +1,27 @@
+/* global styles */
+
+.text_nowrap {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+
+
+.n-data-table-table {
+  .n-data-table-thead {
+    border-color: red !important;
+  }
+  .n-data-table-tbody {
+    .n-data-table-td--fixed-right {
+      .icon-style {
+        font-size: 20px;
+      }
+    }
+  }
+}
+
+// .wrap-custom__table__border.n-data-table .n-data-table-th {
+//   border-color: rgb(44, 45, 51) !important;
+// }
+ 
