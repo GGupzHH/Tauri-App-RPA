@@ -1,6 +1,6 @@
 <script lang="ts">
 import { defineComponent } from 'vue'
-import type { UploadFileInfo } from 'naive-ui'
+import { useRouter } from 'vue-router';
 // import { open } from "@tauri-apps/plugin-dialog";
 // import { invoke } from "@tauri-apps/api/core";
 
@@ -10,21 +10,12 @@ export default defineComponent({
 </script>
 
 <script lang="ts" setup>
+const router = useRouter()
 
-const handleGetExcelData = async () => {
+const handleGetExcelData = async (path: string) => {
   console.log('open')
-  // const file = await open({
-  //   multiple: false,
-  //   filters: [{ name: "Excel", extensions: ["xlsx", "xls"] }],
-  // });
 
-  // if (!file) return;
-
-  // const res = await invoke("read_excel", {
-  //   filePath: file,
-  // });
-
-  // console.log(res);
+  router.push(path)
 };
 </script>
 
@@ -34,8 +25,12 @@ const handleGetExcelData = async () => {
     style="width: 100%;"
   >
     <n-flex>
-      <n-button type="primary" @click="handleGetExcelData">
+      <n-button type="primary" @click="handleGetExcelData('')">
         获取数据测试
+      </n-button>
+
+      <n-button type="primary" @click="handleGetExcelData('/report-page')">
+        数据库测试
       </n-button>
     </n-flex>
   </div>

@@ -32,7 +32,16 @@ const routes: Array<RouteRecordRaw> = [
           title: '首页'
         },
         component: () => import('@/modules/Home/page/home.vue')
-      }
+      },
+      {
+        path: '/report-page',
+        name: 'ReportPage',
+        meta: {
+          title: '数据库测试页'
+        },
+        component: () => import('@/modules/Home/page/report-page.vue')
+      },
+
     ]
   },
   {
